@@ -47,7 +47,7 @@ void ribi::ToolMultiEncrangerMainDialog::Encrypt()
   //Convert plaintext lines to string
   m_encrypted_text.clear();
   for (const auto& s: v) { m_encrypted_text += s + '\n'; }
-  m_encrypted_text.resize(m_plain_text.size() - 1); //Pop trailing newline
+  m_encrypted_text.resize(m_encrypted_text.size() - 1); //Pop trailing newline
 }
 
 void ribi::ToolMultiEncrangerMainDialog::SetEncryptedText(const std::string& s)
@@ -58,6 +58,7 @@ void ribi::ToolMultiEncrangerMainDialog::SetEncryptedText(const std::string& s)
 void ribi::ToolMultiEncrangerMainDialog::SetKey(const int i)
 {
   m_encranger.reset(new Encranger(i));
+  m_key = i;
 }
 
 void ribi::ToolMultiEncrangerMainDialog::SetPlainText(const std::string& s)
