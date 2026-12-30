@@ -3,3 +3,8 @@ Codecov
 Encranger
 MultiEncranger
 Richèl
+CI
+GoatCounter
+Zensical
+ID
+GPL
